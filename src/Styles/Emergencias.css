@@ -1,0 +1,167 @@
+.emergencias-app {
+  position: relative;
+  min-height: 100vh;
+  background: #f5f6fa;
+  padding: 2rem;
+  font-family: "Poppins", sans-serif;
+}
+
+.titulo {
+  text-align: center;
+  color: #004aad;
+  font-size: 1.6rem;
+  margin-bottom: 1rem;
+}
+
+.lista-emergencias {
+  margin-top: 1.5rem;
+}
+
+.card-emergencia {
+  background: white;
+  border-left: 5px solid #004aad;
+  padding: 1rem;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  margin-bottom: 1rem;
+}
+
+.card-emergencia span.estado {
+  display: inline-block;
+  margin-top: 0.4rem;
+  background: #ff595e;
+  color: white;
+  font-size: 0.8rem;
+  padding: 0.2rem 0.6rem;
+  border-radius: 6px;
+}
+
+.sin-registros {
+  text-align: center;
+  color: #888;
+  font-style: italic;
+  margin-top: 2rem;
+}
+
+/* Botón flotante estilo app */
+.btn-flotante {
+  position: fixed;
+  bottom: 30px;
+  right: 30px;
+  background: #004aad;
+  color: white;
+  border: none;
+  border-radius: 50%;
+  font-size: 2rem;
+  width: 60px;
+  height: 60px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn-flotante:hover {
+  background: #003b8c;
+}
+
+/* Modal estilo app */
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.4);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.modal-app {
+  background: white;
+  width: 400px;
+  padding: 2rem;
+  border-radius: 16px;
+  text-align: center;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.2);
+}
+
+.modal-app h3 {
+  color: #004aad;
+  margin-bottom: 1rem;
+}
+
+.tipos-emergencia {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1rem;
+}
+
+.card-tipo {
+  background: #f0f4ff;
+  border-radius: 12px;
+  padding: 1rem;
+  cursor: pointer;
+  transition: 0.3s;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.card-tipo span {
+  font-size: 0.9rem;
+  margin-top: 0.5rem;
+}
+
+.card-tipo.activo {
+  background: #004aad;
+  color: white;
+  transform: scale(1.05);
+}
+
+textarea {
+  margin-top: 1rem;
+  width: 100%;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  padding: 0.8rem;
+  font-size: 1rem;
+}
+
+.botones-modal {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 1.5rem;
+}
+
+.btn-enviar {
+  background: #004aad;
+  color: white;
+  border: none;
+  padding: 0.6rem 1.4rem;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.btn-cancelar {
+  background: #999;
+  color: white;
+  border: none;
+  padding: 0.6rem 1.4rem;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+/* Notificación */
+.notificacion {
+  position: fixed;
+  bottom: 40px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: #4bb543;
+  color: white;
+  padding: 1rem 2rem;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+  font-weight: bold;
+}

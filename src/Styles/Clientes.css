@@ -1,0 +1,98 @@
+.perfil-page {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 30px;
+  font-family: "Poppins", sans-serif;
+}
+
+.perfil-header {
+  background-color: #0077ff;
+  color: white;
+  padding: 15px 30px;
+  border-radius: 10px;
+  margin-bottom: 25px;
+  text-align: center;
+}
+
+.perfil-container {
+  background: white;
+  border-radius: 15px;
+  padding: 30px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  width: 90%;
+  max-width: 600px;
+  text-align: center;
+}
+
+.foto-perfil-grande {
+  width: 130px;
+  height: 130px;
+  border-radius: 100%;
+  object-fit: cover;
+  border: 3px solid #0077ff;
+  margin-bottom: 15px;
+}
+
+.acciones-cliente {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.btn-accion {
+  background-color: #0077ff;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn-accion:hover {
+  background-color: #005fd1;
+}
+
+.btn-editar {
+  background-color: #ffaa00;
+  color: white;
+  padding: 10px 15px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+}
+
+.editar .form-grid {
+  display: grid;
+  gap: 10px;
+}
+
+.btn-guardar, .btn-cancelar {
+  background-color: #0077ff;
+  color: white;
+  padding: 8px 20px;
+  border: none;
+  border-radius: 8px;
+  margin: 10px;
+  cursor: pointer;
+}
+
+.btn-cancelar {
+  background-color: #999;
+}
+
+.subir-foto input {
+  display: none;
+}
+
+.subir-foto {
+  background: #0077ff;
+  color: white;
+  padding: 6px 15px;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-top: 8px;
+}

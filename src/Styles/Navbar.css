@@ -1,0 +1,20 @@
+/* ...existing code... */
+:root{ --nav-bg:#0b1220; --accent:#00bcd4; --muted:#94a3b8; }
+.navbar{ position:sticky; top:0; z-index:100; background:linear-gradient(90deg,var(--nav-bg),#122033); border-bottom:3px solid var(--accent); }
+.navbar-inner{ max-width:1200px; margin:0 auto; display:flex; align-items:center; justify-content:space-between; padding:10px 18px; gap:12px; }
+.navbar-left{ display:flex; align-items:center; gap:12px; }
+.navbar-logo{ display:flex; align-items:center; gap:8px; cursor:pointer; user-select:none; }
+.logo-emoji{ font-size:1.4rem; } .logo-text{ color:var(--accent); font-weight:800; font-size:1.05rem; }
+.navbar-toggle{ display:none; background:transparent; border:none; padding:6px; border-radius:8px; cursor:pointer; }
+.hamburger, .hamburger::before, .hamburger::after { display:block; width:22px; height:2px; background:#e6f7fa; border-radius:2px; position:relative; transition:all 0.18s ease; }
+.hamburger::before, .hamburger::after{ content:""; position:absolute; left:0; }
+.hamburger::before{ top:-7px } .hamburger::after{ top:7px }
+.navbar-toggle.open .hamburger{ background:transparent; } .navbar-toggle.open .hamburger::before{ transform:translateY(7px) rotate(45deg); } .navbar-toggle.open .hamburger::after{ transform:translateY(-7px) rotate(-45deg); }
+.navbar-menu{ display:flex; align-items:center; gap:16px; } .navbar-menu ul{ display:flex; gap:18px; margin:0; padding:0; list-style:none; align-items:center; }
+.navlink{ color:#ffffff; text-decoration:none; font-weight:600; padding:8px 10px; border-radius:8px; transition:background 0.15s, color 0.15s; }
+.navlink:hover{ background:rgba(255,255,255,0.04); color:var(--accent); } .navlink.active{ background:rgba(0,188,212,0.12); color:var(--accent); }
+.navbar-right{ display:flex; align-items:center; gap:12px; } .user-info{ text-align:right; color:#fff; margin-right:8px; line-height:1; } .user-name{ font-weight:700; font-size:0.95rem; } .user-role{ color:var(--muted); font-size:0.8rem; }
+.logout-btn{ background-color:#ef4444; color:#fff; border:none; padding:8px 12px; border-radius:8px; cursor:pointer; font-weight:600; }
+.auth-links .btn-outline{ border:1px solid rgba(255,255,255,0.12); padding:6px 10px; border-radius:8px; color:#fff; text-decoration:none; }
+@media (max-width:900px){ .navbar-toggle{ display:block } .navbar-menu{ position:absolute; top:calc(100% + 8px); left:12px; right:12px; background:linear-gradient(180deg, rgba(11,17,28,0.98), rgba(9,14,22,0.98)); border-radius:10px; padding:12px; box-shadow:0 12px 30px rgba(2,6,23,0.4); transform-origin:top; max-height:0; overflow:hidden; transition:max-height 0.22s ease; } .navbar-menu.show{ max-height:420px } .navbar-menu ul{ flex-direction:column; gap:8px } .navbar-right{ display:none } }
+/* ...existing code... */

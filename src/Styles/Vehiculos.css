@@ -1,0 +1,18 @@
+/* ...existing code... */
+.vehiculos-page{ padding:20px; font-family:"Poppins",Arial,sans-serif; background:#f6f9ff; min-height:100vh; }
+.vehiculos-header{ display:flex; justify-content:space-between; align-items:center; gap:12px; margin-bottom:14px; }
+.header-actions{ display:flex; gap:8px; }
+.vehiculos-list{ display:grid; gap:12px; grid-template-columns:1fr; }
+.vehiculo-card{ background:#fff; border-radius:10px; padding:12px; display:flex; gap:12px; align-items:flex-start; box-shadow:0 6px 18px rgba(3,64,120,0.04); border:1px solid #e6eefc; position:relative; }
+.vehiculo-top{ display:flex; justify-content:space-between; width:100%; }
+.vehiculo-info{ flex:1; } .placa{ font-size:1.05rem; color:#0b47a8; }
+.meta{ color:#374151; font-size:0.95rem; margin-top:4px; } .detalle{ color:#6b7280; font-size:0.9rem; margin-top:4px; }
+.vehiculo-foto{ width:120px; height:80px; object-fit:cover; border-radius:8px; }
+.vehiculo-actions{ position:relative; } .gear{ background:transparent; border:none; font-size:20px; cursor:pointer; }
+.menu{ position:absolute; right:0; top:30px; background:#fff; border:1px solid #e5e7eb; box-shadow:0 8px 20px rgba(2,6,23,0.08); border-radius:8px; min-width:180px; z-index:20; display:flex; flex-direction:column; }
+.menu-item{ padding:10px 12px; text-align:left; background:transparent; border:none; cursor:pointer; } .menu-item:hover{ background:#f1f5f9; } .menu-item.danger{ color:#ef4444; }
+.empty{ color:#6b7280; padding:16px; }
+.modal{ position:fixed; inset:0; display:flex; align-items:center; justify-content:center; background:rgba(10,15,30,0.4); z-index:30; padding:12px; }
+.vehiculo-form{ width:100%; max-width:560px; background:#fff; padding:16px; border-radius:10px; } .vehiculo-form label{ display:block; margin-bottom:10px; } .vehiculo-form input, .vehiculo-form textarea, .vehiculo-form select{ width:100%; padding:8px 10px; border:1px solid #d1d5db; border-radius:8px; margin-top:6px; } .row-two{ display:flex; gap:8px; } .row-two label{ flex:1; } .form-actions{ display:flex; gap:8px; margin-top:10px; justify-content:flex-end; }
+.btn-primary{ background:#0060d6; color:#fff; border:none; padding:8px 12px; border-radius:8px; cursor:pointer; } .btn-link{ background:transparent; border:none; color:#0b47a8; cursor:pointer; }
+/* ...existing code... */

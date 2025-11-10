@@ -1,0 +1,53 @@
+/* ...existing rules... */
+
+.map-container {
+  width: 100%;
+  height: 380px;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 8px 28px rgba(16,24,40,0.06);
+  border: 1px solid #e6eefc;
+  background: #e9f2ff;
+  margin-bottom: 12px;
+}
+
+/* responsive */
+@media (max-width: 900px) {
+  .map-container { height: 280px; }
+}
+/* Añadidos para MapPopayan y estilos faltantes */
+.map-wrap { max-width:1200px; margin:0 auto 18px; border-radius:12px; overflow:hidden; display:flex; justify-content:center; align-items:center; padding:12px; }
+.mini-map { position:relative; width:100%; max-width:980px; height:320px; border-radius:10px; box-shadow:0 10px 30px rgba(2,6,23,0.06); overflow:visible; background:linear-gradient(180deg,#eef6ff,#fff); display:flex; align-items:center; justify-content:center; }
+.mini-map-svg { width:100%; height:100%; display:block; border-radius:8px; }
+
+/* Popup */
+.map-popup {
+  position: absolute;
+  left: 50%;
+  top: 18%;
+  transform: translateX(-50%);
+  min-width:220px;
+  background:#fff;
+  border-radius:10px;
+  padding:12px;
+  box-shadow:0 12px 36px rgba(2,6,23,0.12);
+  z-index:60;
+  font-family:inherit;
+}
+.map-popup .small { color:#6b7280; font-size:0.88rem; margin-top:6px; }
+
+/* Legend */
+.map-legend { position:absolute; right:12px; bottom:12px; background:rgba(255,255,255,0.9); padding:8px 10px; border-radius:8px; box-shadow:0 8px 20px rgba(2,6,23,0.06); font-weight:700; color:#0b4aa3; }
+.legend-item { display:flex; align-items:center; gap:8px; font-size:0.9rem; }
+.legend-item .dot { width:10px; height:10px; background:#0b4aa3; border-radius:999px; display:inline-block; }
+
+/* buttons (se usan en popup) */
+.btn-primary{ background: linear-gradient(90deg,#0b4aa3,#004aad); color:#fff; border:none; padding:8px 10px; border-radius:8px; cursor:pointer; font-weight:700; margin-right:8px; }
+.btn-link{ background:transparent; border:none; color:#0b47a8; cursor:pointer; font-weight:700; }
+
+/* responsive */
+@media (max-width:900px) {
+  .mini-map { height:220px; }
+  .map-popup { left: 50%; top: 10%; transform: translateX(-50%); }
+  .map-legend { right:8px; bottom:8px; padding:6px 8px; }
+}

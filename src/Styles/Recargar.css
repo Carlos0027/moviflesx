@@ -1,0 +1,26 @@
+.recargar-page { font-family:"Poppins",Arial,sans-serif; padding:20px; max-width:1100px; margin:0 auto; color:#0f1724; }
+.rec-header { display:flex; justify-content:space-between; align-items:center; margin-bottom:12px; }
+.rec-header h2 { color:#0b4aa3; margin:0; }
+.rec-grid { display:grid; grid-template-columns: 1fr 420px; gap:18px; }
+.rec-card, .rec-list { background:#fff; padding:16px; border-radius:12px; border:1px solid #eef6ff; box-shadow:0 8px 24px rgba(2,6,23,0.03); }
+.saldo { font-weight:800; font-size:1.6rem; color:#065f46; margin:12px 0 18px 0; }
+.rec-form label { display:block; font-weight:700; margin-top:8px; }
+.rec-form input, .rec-form select { width:100%; padding:10px; border-radius:10px; border:1px solid #e6eefc; margin-top:6px; background:#fbfdff; }
+.quick-row { display:flex; gap:8px; margin-top:10px; flex-wrap:wrap; }
+.quick-btn { background:#eef2ff; color:#063970; border:1px solid #c7ddff; padding:8px 12px; border-radius:10px; cursor:pointer; font-weight:700; }
+.actions { margin-top:12px; display:flex; gap:8px; }
+.rec-msg { margin-top:12px; padding:10px; background:#ecfdf5; color:#065f46; border-radius:8px; border:1px solid #bbf7d0; font-weight:700; }
+
+.pagos-list { list-style:none; padding:0; margin:0; display:flex; flex-direction:column; gap:10px; }
+.pago-item { display:flex; justify-content:space-between; align-items:center; padding:10px; border-radius:10px; background:#fbfdff; border:1px solid #eef6ff; }
+.pago-top { color:#0b4aa3; font-weight:800; }
+.pago-date { color:#6b7280; font-size:0.9rem; }
+.trans { font-size:0.85rem; color:#475569; }
+.estado { padding:6px 10px; border-radius:999px; font-weight:700; margin-top:4px; display:inline-block; }
+.estado.completado { background:#ecfdf5; color:#065f46; border:1px solid #bbf7d0; }
+.empty { color:#6b7280; padding:12px; }
+
+/* responsive */
+@media (max-width:900px) {
+  .rec-grid { grid-template-columns:1fr; }
+}

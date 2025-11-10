@@ -1,0 +1,60 @@
+.pagos-container {
+  padding: 2rem;
+  background: #f4f7fb;
+  font-family: "Poppins", sans-serif;
+  min-height: 100vh;
+}
+
+.pagos-container h2 {
+  color: #004aad;
+  text-align: center;
+}
+
+.sin-pagos {
+  text-align: center;
+  color: #555;
+  margin-top: 2rem;
+}
+
+.tabla-pagos {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 2rem;
+  background: white;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.tabla-pagos th {
+  background: #004aad;
+  color: white;
+  padding: 0.8rem;
+  text-align: center;
+}
+
+.tabla-pagos td {
+  padding: 0.8rem;
+  text-align: center;
+  border-bottom: 1px solid #eee;
+}
+
+.estado {
+  padding: 0.3rem 0.6rem;
+  border-radius: 6px;
+  color: white;
+  font-weight: bold;
+}
+
+.estado.completado {
+  background: #28a745;
+}
+
+.estado.pendiente {
+  background: #ffc107;
+  color: #333;
+}
+
+.estado.fallido {
+  background: #dc3545;
+}

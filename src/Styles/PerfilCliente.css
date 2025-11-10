@@ -1,0 +1,66 @@
+.perfil-container {
+  max-width: 600px;
+  margin: 3rem auto;
+  background: white;
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.perfil-container h2 {
+  text-align: center;
+  color: #004aad;
+  margin-bottom: 1.5rem;
+}
+
+.perfil-card {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.perfil-card label {
+  font-weight: 500;
+  color: #444;
+}
+
+.perfil-card input {
+  padding: 0.8rem;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  font-size: 1rem;
+}
+
+.perfil-card input:disabled {
+  background: #f8f8f8;
+  color: #777;
+}
+
+.btn-editar,
+.btn-guardar {
+  margin-top: 1rem;
+  padding: 0.9rem;
+  border: none;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn-editar {
+  background-color: #004aad;
+  color: white;
+}
+
+.btn-editar:hover {
+  background-color: #003a8c;
+}
+
+.btn-guardar {
+  background-color: #28a745;
+  color: white;
+}
+
+.btn-guardar:hover {
+  background-color: #1e7e34;
+}
